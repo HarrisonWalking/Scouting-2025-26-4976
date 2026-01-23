@@ -11,6 +11,13 @@ export function App() {
       <div className="title">PRE-GAME</div>
       <TextBox/>
       <TextBox/>
+      Team Color
+      <TeamBox/>
+      No Show
+      <Checkbox/>
+      _______________________________________
+      <div className="title">AUTO</div>
+      <TallySet/>
     </div>
   );
 }
@@ -46,6 +53,39 @@ export function TextBox() {
       placeholder={"Tooltip"}
       className="inputText"
     />
+  )
+}
+
+export function TeamBox() {
+  return(
+    <div className="row">
+      <input
+        type="checkbox"
+        className="checkboxB"
+      />
+      <div className="checkboxSpacer"/>
+      <input
+        type="checkbox"
+        className="checkboxR"
+      />
+    </div>
+  )
+}
+
+export function Checkbox() {
+  return(
+      <input
+        type="checkbox"
+        className="checkboxG"
+      />
+  )
+}
+
+export function TallySet() {
+  return(
+    <div className="row">
+      <button className="tallyButton"/>
+    </div>
   )
 }
 
