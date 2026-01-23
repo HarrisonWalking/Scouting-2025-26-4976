@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+/*Placeholder for phone screen just to organise it in a phones format*/
+.screen {
+    font-family: 'Nunito', sans-serif;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*Header class*/
+.title {
+    text-align: center;
+    font-size: larger;
+    border-bottom: solid black 1px;
+    margin: 10px 10px;
+}
+
+/*Alignment classes*/
+.row {
+    display: flex;
+    flex-direction: row;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+}
+
+/*Navigation Buttons*/
+.navBut {
+    margin-top: 20px;
+    width: 175px;
+    height: 60px;
+    text-align: center;
+    font-size: large;
+    background-color: rgb(255, 255, 255);
+    border: #555555 solid 1px;
+    transition: 0.3s;
+}
+
+.navBut:hover{
+    background-color:#555555;
+    color: white;
+}
+
+.navBut:active{
+    transition: 0s;
+    color: white;
+    border-color: black;
+    background-color: black;
+}
+
+.inputText{
+    margin-top: 20px;
+    width: 175px;
+    height: 20px;
+    font-size: medium;
+    outline: none;
+    border: none;
+    border-bottom: solid #555555 1px;
+    transition: 0.1s;
+}
+
+.inputText:focus{
+    border: none;
+    border-bottom: 3px solid #555;
+}
+
+.checkboxR {
+        width: 40px;
+        height: 40px;
+        appearance: none;
+        border: solid #f44336 2px;
+        background-color: white;
+        cursor: pointer;
+}
+
+.checkboxR:checked{
+    background-color: #f44336;
+}
+
+.checkboxB{
+    width: 40px;
+    height: 40px;
+    appearance: none;
+    border: solid #008CBA 2px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.checkboxB:checked{
+    background-color: #008CBA;
+}
+
+.checkboxG{
+    width: 40px;
+    height: 40px;
+    appearance: none;
+    border: solid #555555 2px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.checkboxG:checked{
+    color: white;
+    background-color: #555555;
+}
